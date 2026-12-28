@@ -1,0 +1,58 @@
+{
+  "name": "cliprelay",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI and lightweight Node.js SDK for ClipRelay AI video & image generation (Seedance 2.6, Kling 4.5, HappyWan, Muse Video 2, GPT Image 2.6, Nano Banana 3, Seedream 5.5) and remote MCP setup.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./catalog": "./src/catalog.mjs",
+    "./client": "./src/client.mjs",
+    "./quote": "./src/quote.mjs",
+    "./mcp": "./src/mcp.mjs"
+  },
+  "bin": {
+    "cliprelay": "./bin/cliprelay.mjs",
+    "cliprelay-cli": "./bin/cliprelay.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/cli.test.mjs",
+    "check": "node --check bin/cliprelay.mjs && node --check src/index.mjs && node --check src/cli.mjs && node --check src/catalog.mjs && node --check src/client.mjs && node --check src/quote.mjs && node --check src/mcp.mjs && node --check src/format.mjs"
+  },
+  "keywords": [
+    "cliprelay",
+    "ai-video",
+    "ai-image",
+    "video-generation",
+    "image-generation",
+    "seedance",
+    "kling",
+    "happywan",
+    "muse-video",
+    "gpt-image",
+    "seedream",
+    "nano-banana",
+    "mcp",
+    "cli",
+    "sdk"
+  ],
+  "author": "ClipRelay AI",
+  "license": "MIT",
+  "homepage": "https://cliprelayai.com/video",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cliprelay-ai/cliprelay-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cliprelay-ai/cliprelay-cli/issues"
+  }
+}

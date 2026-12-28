@@ -1,0 +1,13 @@
+node_modules/
+*.tgz
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*.egg-info/
+python/dist/
+python/build/
+.pytest_cache/
+.DS_Store
+out.png
+out.mp4
